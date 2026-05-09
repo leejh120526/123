@@ -1,0 +1,27 @@
+/* Tailwind CSS가 모든 스타일을 처리합니다 */
+
+/* 필요한 경우 여기에 커스텀 CSS를 추가하세요 */
+
+/* Toast 애니메이션 */
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 스크롤바 숨김 */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+
